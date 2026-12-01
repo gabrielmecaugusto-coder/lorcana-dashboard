@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T20:06:14+0000",
+"updated": "2026-12-01T20:05:31+0000",
 "groups": [
 {
 "groupId": 17690,
@@ -75295,6 +75295,16 @@
 "rarity": "Promo",
 "number": "1",
 "text": "[Rush Hour] When you play this character, chosen character gains Rush this turn. (They can challenge the turn they're played.)",
+"franchise": "Standard Characters",
+"cost": "3",
+"version": "Taxi Driver",
+"inkable": "No",
+"ink": "Ruby",
+"cardType": "Character",
+"classification": "Dreamborn;Hero",
+"strength": "4",
+"willpower": "2",
+"lore": "1",
 "isSingle": true
 },
 {
@@ -75303,7 +75313,20 @@
 "name": "Mickey Mouse - Brave Little Prince",
 "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/735908_200w.jpg",
 "url": "https://www.tcgplayer.com/product/735908/lorcana-tcg-disney-lorcana-promo-cards-mickey-mouse-brave-little-prince",
-"isSingle": false
+"rarity": "Promo",
+"number": "1",
+"text": "Shift 5 Ink (You may pay 5 Ink to play this on top of one of your characters named Mickey Mouse.)\r\nEvasive (Only characters with Evasive can challenge this character.)\r\n[Crowning Achievement]While this character has a card under him, he gets +3 Strength, +3 Willpower, and +3 Lore.",
+"franchise": "Standard Characters",
+"cost": "3",
+"version": "Brave Little Prince",
+"inkable": "Yes",
+"ink": "Ruby",
+"cardType": "Character",
+"classification": "Floodborn;Hero;Prince",
+"strength": "2",
+"willpower": "2",
+"lore": "1",
+"isSingle": true
 }
 ]
 }
