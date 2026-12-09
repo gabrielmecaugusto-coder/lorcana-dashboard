@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T20:06:16+0000",
+"updated": "2026-12-08T20:09:21+0000",
 "groups": [
 {
 "groupId": 17690,
@@ -75186,6 +75186,14 @@
 "isSingle": true
 },
 {
+"productId": 732634,
+"groupId": 23234,
+"name": "Moana - Kakamora Leader",
+"imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732634_200w.jpg",
+"url": "https://www.tcgplayer.com/product/732634/lorcana-tcg-disney-lorcana-promo-cards-moana-kakamora-leader",
+"isSingle": false
+},
+{
 "productId": 732635,
 "groupId": 23234,
 "name": "Maui - Stubborn Trickster",
@@ -75204,6 +75212,27 @@
 "strength": "4",
 "willpower": "4",
 "lore": "3",
+"isSingle": true
+},
+{
+"productId": 732636,
+"groupId": 23234,
+"name": "Lilo - Patient Weaver",
+"imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732636_200w.jpg",
+"url": "https://www.tcgplayer.com/product/732636/lorcana-tcg-disney-lorcana-promo-cards-lilo-patient-weaver",
+"rarity": "Promo",
+"number": "12",
+"text": "Support (Whenever this character quests, you may add their Strength to another chosen character's Strength this turn.)",
+"franchise": "Lilo and Stitch",
+"cost": "2",
+"version": "Patient Weaver",
+"inkable": "Yes",
+"ink": "Amber",
+"cardType": "Character",
+"classification": "Storyborn;Hero",
+"strength": "2",
+"willpower": "3",
+"lore": "1",
 "isSingle": true
 },
 {
