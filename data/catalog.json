@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T20:09:21+0000",
+"updated": "2026-12-09T20:06:35+0000",
 "groups": [
 {
 "groupId": 17690,
@@ -75191,7 +75191,20 @@
 "name": "Moana - Kakamora Leader",
 "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/732634_200w.jpg",
 "url": "https://www.tcgplayer.com/product/732634/lorcana-tcg-disney-lorcana-promo-cards-moana-kakamora-leader",
-"isSingle": false
+"rarity": "Promo",
+"number": "10",
+"text": "Shift 5 (You may pay 5 Ink to play this on top of one of your characters named Moana.)\r\n[Gathering Forces] When you play this character, you may move any number of your characters to the same location for free. Gain 1 lore for each character you moved.",
+"franchise": "Moana",
+"cost": "7",
+"version": "Kakamora Leader",
+"inkable": "Yes",
+"ink": "Ruby",
+"cardType": "Character",
+"classification": "Floodborn;Hero;Captain;Pirate;Princess",
+"strength": "6",
+"willpower": "5",
+"lore": "1",
+"isSingle": true
 },
 {
 "productId": 732635,
