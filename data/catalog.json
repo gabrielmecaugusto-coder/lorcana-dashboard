@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:04:47+0000",
+"updated": "2026-12-19T20:06:21+0000",
 "groups": [
 {
 "groupId": 17690,
@@ -75431,6 +75431,27 @@
 "strength": "2",
 "willpower": "2",
 "lore": "1",
+"isSingle": true
+},
+{
+"productId": 739418,
+"groupId": 23234,
+"name": "Scrooge McDuck - Reformed Ebenezer",
+"imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/739418_200w.jpg",
+"url": "https://www.tcgplayer.com/product/739418/lorcana-tcg-disney-lorcana-promo-cards-scrooge-mcduck-reformed-ebenezer",
+"rarity": "Promo",
+"number": "1",
+"text": "Shift 4 Ink (You may pay 4 Ink to play this on top of one of your characters named Scrooge McDuck.)\r\n[Spreading Joy] When you play this character, you may put a card from the top of your deck facedown under each of your other characters. If you do, those characters gain Ward until the start of your next turn. (Opponents can't choose them except to challenge.)",
+"franchise": "Mickey's Christmas Carol",
+"cost": "6",
+"version": "Reformed Ebenezer",
+"inkable": "Yes",
+"ink": "Sapphire",
+"cardType": "Character",
+"classification": "Floodborn;Hero",
+"strength": "4",
+"willpower": "6",
+"lore": "2",
 "isSingle": true
 }
 ]
